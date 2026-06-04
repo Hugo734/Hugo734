@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Hugo Daniel Castillo Ovando
 
-<!--
-**Hugo734/Hugo734** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- One-liner about yourself -->
+> [Role / tagline — e.g., "Software Engineer focused on backend systems and developer tooling"]
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Currently working on: <!-- project or goal -->
+- Currently learning: <!-- technology or skill -->
+- Looking to collaborate on: <!-- type of projects -->
+- Ask me about: <!-- your areas of expertise -->
+- Fun fact: <!-- something interesting -->
+
+---
+
+## Tech Stack
+
+<!-- Add or remove as needed -->
+**Languages:** <!-- e.g. Python, JavaScript, Go -->
+**Frameworks:** <!-- e.g. FastAPI, React, Django -->
+**Tools:** <!-- e.g. Docker, Git, PostgreSQL -->
+**Cloud:** <!-- e.g. AWS, GCP, Azure -->
+
+---
+
+## Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [Project Name](#) | Short description | Tech used |
+| [Project Name](#) | Short description | Tech used |
+
+---
+
+## Contact
+
+- Email: hugodanielco@gmail.com
+- LinkedIn: <!-- your LinkedIn URL -->
+- Portfolio: <!-- your website if any -->
