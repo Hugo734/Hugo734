@@ -32,9 +32,6 @@ Currently exploring autonomous systems, teleoperation, and AI-driven robotics.
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-Physics%20Sim-brightgreen?style=for-the-badge)
 ![Mc_rtc](https://img.shields.io/badge/mc__rtc-Robot%20Control-blue?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
