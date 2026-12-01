@@ -39,6 +39,7 @@ Currently exploring autonomous systems, teleoperation, and AI-driven robotics.
 
 For detailed information about all my projects, visit my personal website:
 
+**[hugo734.github.io](https://hugo734.github.io)**
 
 ---
 
